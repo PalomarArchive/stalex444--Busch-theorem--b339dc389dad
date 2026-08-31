@@ -1,0 +1,9 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BuschTheorem.homogeneity_automatic",
+    "BuschTheorem.busch_representation"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
