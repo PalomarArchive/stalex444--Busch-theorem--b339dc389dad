@@ -31,7 +31,12 @@ lake build
 (pinned toolchain and Mathlib; a green build is the kernel
 verification).
 
-This entry is part of a larger kernel-verified development:
+This repository is the complete, self-contained proof development for
+this entry — nothing is imported from any parent project. It was
+developed within, and extracted verbatim from, the larger
+kernel-verified project
 [stalex444/pdt-lean](https://github.com/stalex444/pdt-lean)
-(Zenodo concept DOI
+(pinned revision
+[`d66ffbe`](https://github.com/stalex444/pdt-lean/tree/d66ffbe813e48636aa636ffcd80070b81cbf10da),
+where the same module and comparator surface live; Zenodo concept DOI
 [10.5281/zenodo.21210683](https://doi.org/10.5281/zenodo.21210683)).

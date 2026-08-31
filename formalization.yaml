@@ -103,6 +103,17 @@ related_formalizations:
       Busch/Gleason-type representation theorem for effect measures
       (checked at HEAD 4a4de62, 2026-08-24) — adjacent infrastructure, not this theorem.
 
+  - id: "https://github.com/stalex444/pdt-lean (parent development; pinned: commit d66ffbe813e48636aa636ffcd80070b81cbf10da)"
+    relationship: "other"
+    note: >-
+      The parent project this entry was developed in. This repository is
+      the complete EXTRACTED proof development, not a wrapper: the full
+      PdtBusch.lean module (the entire proof), the compared surface, and
+      the pinned toolchain build here self-contained, importing nothing
+      from the parent. At the pinned revision the parent's
+      PdtBusch.lean, Challenge.lean, and Solution.lean are verbatim
+      identical to this repository's copies.
+
 status:
   scope: >-
     Formalized, 2 compared theorems, finite dimension (matrices over the
