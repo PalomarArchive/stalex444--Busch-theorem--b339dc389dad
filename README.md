@@ -8,9 +8,10 @@ density matrix via the trace pairing. Existence and uniqueness are both
 compared (`busch_representation`). This is Born-rule uniqueness in the
 POVM reading, valid in every finite dimension — already at dimension 2,
 where Gleason's theorem (which requires dimension at least 3) does not
-apply. No continuity is assumed anywhere: the analytic heart, that
-nonnegativity plus additivity force real homogeneity on the effect
-interval, is compared separately (`homogeneity_automatic`). The
+apply. No continuity is assumed anywhere: the analytic heart — that for a
+normalized measure, nonnegativity plus additivity force real
+homogeneity on the effect interval — is compared separately
+(`homogeneity_automatic`). The
 compared statements use only Mathlib vocabulary (`Matrix.PosSemidef`,
 `Matrix.trace`) — zero custom definitions. Axioms on both compared
 theorems: `propext`, `Classical.choice`, `Quot.sound`.
